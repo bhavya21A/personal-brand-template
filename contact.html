@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Mira Voss to book a strategic growth consultation.">
+  <title>Contact | Mira Voss</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="index.html"><span class="brand-mark">MV</span><span>Mira Voss</span></a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle><span></span><span></span><span></span></button>
+      <div class="nav-menu" data-nav-menu>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <a class="btn btn-small btn-primary nav-cta" href="#booking">Book a Call</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero contact-hero">
+      <div class="container page-hero-grid">
+        <div class="reveal">
+          <p class="eyebrow">Contact</p>
+          <h1>Let's talk about what you are building and what needs to get clearer.</h1>
+          <p>Use the form to share a little context. You will receive a thoughtful reply within two business days.</p>
+        </div>
+        <div class="page-hero-image reveal"><img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1200&q=82" alt="Bright table prepared for a client consultation"></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="booking">
+      <div class="container contact-grid">
+        <div class="contact-aside reveal">
+          <p class="eyebrow">Start here</p>
+          <h2>Book a fit call or send a note.</h2>
+          <p>A good first conversation should leave you clearer, even if we decide not to work together.</p>
+          <div class="contact-methods">
+            <a href="mailto:hello@miravoss.co"><span>Email</span>hello@miravoss.co</a>
+            <a href="#"><span>LinkedIn</span>/in/miravoss</a>
+            <a href="#"><span>Instagram</span>@miravoss.co</a>
+          </div>
+        </div>
+        <form class="contact-form reveal" data-contact-form>
+          <div class="form-row"><label for="name">Name</label><input id="name" name="name" type="text" placeholder="Your name" required></div>
+          <div class="form-row"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div>
+          <div class="form-row">
+            <label for="work">What kind of support are you looking for?</label>
+            <select id="work" name="work" required>
+              <option value="">Choose one</option>
+              <option>1:1 Strategic Advisory</option>
+              <option>Growth Clarity Intensive</option>
+              <option>Leadership Workshop</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="form-row"><label for="message">Tell me what is happening</label><textarea id="message" name="message" rows="6" placeholder="Share your goals, challenges, timeline, and anything useful to know." required></textarea></div>
+          <button class="btn btn-primary" type="submit">Send Inquiry</button>
+          <p class="form-status" data-form-status aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">Before the call</p><h2>Three prompts worth considering.</h2></div>
+        <div class="process-grid">
+          <article class="process-step reveal"><span>01</span><h3>Where are you now?</h3><p>Think about your offer, audience, revenue, energy, and the decisions you keep postponing.</p></article>
+          <article class="process-step reveal"><span>02</span><h3>What feels costly?</h3><p>Name the friction that is taking too much attention, time, confidence, or money.</p></article>
+          <article class="process-step reveal"><span>03</span><h3>What would change?</h3><p>Imagine what would be different if the next 90 days had clearer direction and support.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand footer-brand" href="index.html"><span class="brand-mark">MV</span><span>Mira Voss</span></a><p>Strategic growth advisory for founders, experts, and ambitious professionals.</p></div>
+      <div><h3>Navigate</h3><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a></div>
+      <div><h3>Connect</h3><a href="mailto:hello@miravoss.co">hello@miravoss.co</a><a href="#">LinkedIn</a><a href="#">Instagram</a></div>
+    </div>
+    <div class="container footer-bottom"><span>&copy; 2026 Mira Voss. All rights reserved.</span><span>Built for high-trust expert brands.</span></div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
